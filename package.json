@@ -1,0 +1,12 @@
+{
+  "name": "gezegen-guvertesi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild kaynak/main.js --bundle --minify --format=esm --outfile=app.js"
+  },
+  "devDependencies": {
+    "three": "0.188.0",
+    "esbuild": "0.28.2"
+  }
+}
